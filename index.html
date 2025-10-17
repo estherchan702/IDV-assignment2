@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SVG Transformations Gallery</title>
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; padding: 20px; background: #fff; }
+    h1 { text-align: center; color: #333; margin-bottom: 18px; }
+    table { width: 100%; border-collapse: collapse; background: #fff; }
+    th, td { border: none; padding: 10px; text-align: center; vertical-align: middle; }
+    th { font-weight: 700; color: #333; }
+    .row-label { font-weight: 600; color: #444; width: 120px; text-align: left; }
+    svg.preview { width: 110px; height: 110px; }
+    .hint { color: #6b7280; font-size: 13px; text-align: center; margin-top: 8px; }
+  </style>
+</head>
+<body>
+ <h1>SVG Transformations Gallery</h1>
+  <table>
+    <thead>
+      <tr>
+        <th></th>
+        <th>Original</th>
+        <th>Mirrored (Left-Right)</th>
+        <th>Rotated 180°</th>
+        <th>Vertically Squeezed 50%</th>
+        <th>Grayscale</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- 1. Cake -->
+      <tr>
+        <td class="row-label">Cake</td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <image href="cake-svgrepo-com.svg" width="100" height="100" />
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="scale(-1,1) translate(-100,0)">
+              <image href="cake-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="rotate(180,50,50)">
+              <image href="cake-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="scale(1,0.5) translate(0,100)">
+              <image href="cake-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <defs><filter id="gs-cake"><feColorMatrix type="saturate" values="0"/></filter></defs>
+            <image href="cake-svgrepo-com.svg" width="100" height="100" filter="url(#gs-cake)" />
+          </svg>
+        </td>
+      </tr>
+
+      <!-- 2. Cheese -->
+      <tr>
+        <td class="row-label">Cheese</td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <image href="cheese-svgrepo-com.svg" width="100" height="100" />
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="scale(-1,1) translate(-100,0)">
+              <image href="cheese-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="rotate(180,50,50)">
+              <image href="cheese-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="scale(1,0.5) translate(0,100)">
+              <image href="cheese-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <defs><filter id="gs-cheese"><feColorMatrix type="saturate" values="0"/></filter></defs>
+            <image href="cheese-svgrepo-com.svg" width="100" height="100" filter="url(#gs-cheese)" />
+          </svg>
+        </td>
+      </tr>
+
+      <!-- 3. Egg -->
+      <tr>
+        <td class="row-label">Egg</td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <image href="egg-svgrepo-com.svg" width="100" height="100" />
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="scale(-1,1) translate(-100,0)">
+              <image href="egg-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="rotate(180,50,50)">
+              <image href="egg-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="scale(1,0.5) translate(0,100)">
+              <image href="egg-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <defs><filter id="gs-egg"><feColorMatrix type="saturate" values="0"/></filter></defs>
+            <image href="egg-svgrepo-com.svg" width="100" height="100" filter="url(#gs-egg)" />
+          </svg>
+        </td>
+      </tr>
+
+      <!-- 4. Hand-pulled noodle -->
+      <tr>
+        <td class="row-label">Hand-pulled Noodle</td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <image href="hand-pulled-noodle-svgrepo-com.svg" width="100" height="100" />
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="scale(-1,1) translate(-100,0)">
+              <image href="hand-pulled-noodle-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="rotate(180,50,50)">
+              <image href="hand-pulled-noodle-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="scale(1,0.5) translate(0,100)">
+              <image href="hand-pulled-noodle-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <defs><filter id="gs-noodle"><feColorMatrix type="saturate" values="0"/></filter></defs>
+            <image href="hand-pulled-noodle-svgrepo-com.svg" width="100" height="100" filter="url(#gs-noodle)" />
+          </svg>
+        </td>
+      </tr>
+
+      <!-- 5. Ice-cream -->
+      <tr>
+        <td class="row-label">Ice-cream</td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <image href="ice-cream-svgrepo-com.svg" width="100" height="100" />
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="scale(-1,1) translate(-100,0)">
+              <image href="ice-cream-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="rotate(180,50,50)">
+              <image href="ice-cream-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="scale(1,0.5) translate(0,100)">
+              <image href="ice-cream-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <defs><filter id="gs-icecream"><feColorMatrix type="saturate" values="0"/></filter></defs>
+            <image href="ice-cream-svgrepo-com.svg" width="100" height="100" filter="url(#gs-icecream)" />
+          </svg>
+        </td>
+      </tr>
+
+      <!-- 6. Juice -->
+      <tr>
+        <td class="row-label">Juice</td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <image href="juice-svgrepo-com.svg" width="100" height="100" />
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="scale(-1,1) translate(-100,0)">
+              <image href="juice-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="rotate(180,50,50)">
+              <image href="juice-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="scale(1,0.5) translate(0,100)">
+              <image href="juice-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <defs><filter id="gs-juice"><feColorMatrix type="saturate" values="0"/></filter></defs>
+            <image href="juice-svgrepo-com.svg" width="100" height="100" filter="url(#gs-juice)" />
+          </svg>
+        </td>
+      </tr>
+
+      <!-- 7. Luke -->
+      <tr>
+        <td class="row-label">Luke</td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <image href="luke-svgrepo-com.svg" width="100" height="100" />
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="scale(-1,1) translate(-100,0)">
+              <image href="luke-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="rotate(180,50,50)">
+              <image href="luke-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="scale(1,0.5) translate(0,100)">
+              <image href="luke-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <defs><filter id="gs-luke"><feColorMatrix type="saturate" values="0"/></filter></defs>
+            <image href="luke-svgrepo-com.svg" width="100" height="100" filter="url(#gs-luke)" />
+          </svg>
+        </td>
+      </tr>
+
+      <!-- 8. Mango -->
+      <tr>
+        <td class="row-label">Mango</td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <image href="mango-svgrepo-com.svg" width="100" height="100" />
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="scale(-1,1) translate(-100,0)">
+              <image href="mango-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="rotate(180,50,50)">
+              <image href="mango-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="scale(1,0.5) translate(0,100)">
+              <image href="mango-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <defs><filter id="gs-mango"><feColorMatrix type="saturate" values="0"/></filter></defs>
+            <image href="mango-svgrepo-com.svg" width="100" height="100" filter="url(#gs-mango)" />
+          </svg>
+        </td>
+      </tr>
+
+      <!-- 9. Rice -->
+      <tr>
+        <td class="row-label">Rice</td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <image href="rice-svgrepo-com.svg" width="100" height="100" />
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="scale(-1,1) translate(-100,0)">
+              <image href="rice-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="rotate(180,50,50)">
+              <image href="rice-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="scale(1,0.5) translate(0,100)">
+              <image href="rice-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <defs><filter id="gs-rice"><feColorMatrix type="saturate" values="0"/></filter></defs>
+            <image href="rice-svgrepo-com.svg" width="100" height="100" filter="url(#gs-rice)" />
+          </svg>
+        </td>
+      </tr>
+
+      <!-- 10. Sushi -->
+      <tr>
+        <td class="row-label">Sushi</td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <image href="sushi-svgrepo-com.svg" width="100" height="100" />
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="scale(-1,1) translate(-100,0)">
+              <image href="sushi-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="rotate(180,50,50)">
+              <image href="sushi-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <g transform="scale(1,0.5) translate(0,100)">
+              <image href="sushi-svgrepo-com.svg" width="100" height="100" />
+            </g>
+          </svg>
+        </td>
+        <td>
+          <svg class="preview" viewBox="0 0 100 100">
+            <defs><filter id="gs-sushi"><feColorMatrix type="saturate" values="0"/></filter></defs>
+            <image href="sushi-svgrepo-com.svg" width="100" height="100" filter="url(#gs-sushi)" />
+          </svg>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>
+
